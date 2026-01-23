@@ -1,0 +1,117 @@
+body {
+    background-color: whitesmoke;
+}
+
+p {
+ color: grey;
+     font-size: 16px;
+    letter-spacing: 1px;
+    line-height: 1.6;
+    text-align: center;
+    max-width: 600px;
+    margin: 20px auto;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.crop img {
+ width: 352px;
+ height: 352px;
+ object-fit: cover;
+ object-position: center;
+}
+
+#header {
+font-size: 48px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin-bottom: 40px;
+    color: #000;
+    text-align: center;
+}
+
+.button {
+  display: inline-block;
+  padding: 14px 28px;
+  border: 1px solid #000;
+  text-decoration: none;
+  color: #000;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: background 0.2s ease, color 0.2s ease;
+  background-color: whitesmoke;
+}
+
+.button:hover {
+  background: #000;
+  color: #fff;
+}
+
+.bottom-left {
+  position: fixed;
+  bottom: 40px;
+  left: 40px;
+  display: flex;
+  gap: 16px;
+}
+
+.links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+.links li {
+    margin: 16px 0;
+}
+
+.links a {
+    text-decoration: none;
+    color: #000;
+    font-size: 18px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    position: relative;
+    transition: color 0.2s ease;
+}
+
+.links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 100%;
+    height: 1px;
+    background: #000;
+    transform: scaleX(0);
+    transition: transform 0.3s ease;
+}
+
+.links a:hover::after {
+    transform: scaleX(1);
+}
+
+.center {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+}
+
+.text {
+    color: grey;
+    font-size: 16px;
+    letter-spacing: 1px;
+    line-height: 1.6;
+    text-align: center;
+    max-width: 700px;
+    margin: 20px auto;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.text li {
+    margin: 12px 0;
+}
